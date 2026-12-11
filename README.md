@@ -2,18 +2,18 @@
 
 ![LeviLauncher Logo](https://avatars.githubusercontent.com/u/78095377?s=200&v=4)
 
-# LeviLauncher — Android version
+# devil luancher — Android version
 
 ![Banner](https://camo.githubusercontent.com/bd7bd77cb422a267057d9863095b239b096d4f46dc831a37b45867a9acfad697/68747470733a2f2f63617073756c652d72656e6465722e76657263656c2e6170702f6170693f747970653d576176696e6726636f6c6f723d74696d654772616469656e74266865696768743d33303026616e696d6174696f6e3d66616465496e2673656374696f6e3d68656164657226746578743d4c6576694d4326666f6e7453697a653d313230)
 
 **A lightweight Android launcher for Minecraft Bedrock Edition**
 
-[![GitHub Release](https://img.shields.io/github/v/release/LiteLDev/LeviLauncher-Android?style=flat-square&color=blue)](https://github.com/LiteLDev/LeviLauncher-Android/releases)
-[![License: Apache 2.0](https://img.shields.io/github/license/LiteLDev/LeviLauncher-Android)](https://github.com/LiteLDev/LeviLauncher-Android/blob/main/LICENSE)
-[![Issues](https://img.shields.io/github/issues/LiteLDev/LeviLauncher-Android?style=flat-square&color=red)](https://github.com/LiteLDev/LeviLauncher-Android/issues)
-[![Stars](https://img.shields.io/github/stars/LiteLDev/LeviLauncher-Android?style=flat-square&color=yellow)](https://github.com/LiteLDev/LeviLauncher-Android)
-[![Downloads](https://img.shields.io/github/downloads/LiteLDev/LeviLauncher-Android/total.svg)](https://github.com/LiteLDev/LeviLauncher-Android/releases)
-[![Android](https://img.shields.io/badge/Android-9.0%2B-green?style=flat-square&logo=android)](https://www.android.com/)
+[![GitHub Release](https://img.shields.io/github/v/release/AhhmedLM/devil-luancher?style=flat-square&color=red)](https://github.com/AhhmedLM/devil-luancher/releases)
+[![License: Apache 2.0](https://img.shields.io/github/license/AhhmedLM/devil-luancher)](https://github.com/AhhmedLM/devil-luancher/blob/main/LICENSE)
+[![Issues](https://img.shields.io/github/issues/AhhmedLM/devil-luancher?style=flat-square&color=red)](https://github.com/AhhmedLM/devil-luancher/issues)
+[![Stars](https://img.shields.io/github/stars/AhhmedLM/devil-luancher?style=flat-square&color=yellow)](https://github.com/AhhmedLM/devil-luancher)
+[![Downloads](https://img.shields.io/github/downloads/AhhmedLM/devil-luancher/total.svg)](https://github.com/AhhmedLM/devil-luancher/releases)
+[![Android](https://img.shields.io/badge/Android-9.0%2B-red?style=flat-square&logo=android)](https://www.android.com/)
 
 **[Documentation](https://levimc.org/LeviLauncher/?platform=android)** · **[Native mod development](https://levimc.org/tutorials/develop/first-android-mod/)**
 
@@ -23,11 +23,11 @@
 
 ## Introduction
 
-This repository is the **Android version** of LeviLauncher; the **Windows version** is developed in [LiteLDev/LeviLauncher](https://github.com/LiteLDev/LeviLauncher). Both share one guide at [levimc.org/LeviLauncher](https://levimc.org/LeviLauncher/) (Windows / Android tabs); native mod development is documented in the [LeviLamina docs](https://levimc.org/tutorials/develop/first-android-mod/). There is no iOS version, and none is planned.
+This repository is **devil luancher** (Android), based on LeviLauncher.
 
-LeviLauncher is a lightweight, open-source Android launcher specifically designed for legitimate players of Minecraft Bedrock Edition (MCBE). It works alongside your Google Play installation of Minecraft, allowing you to manage multiple game versions and extend functionality with native mods.
+devil luancher is a lightweight, open-source Android launcher specifically designed for legitimate players of Minecraft Bedrock Edition (MCBE). It works alongside your Google Play installation of Minecraft, allowing you to manage multiple game versions and extend functionality with native mods.
 
-LeviLauncher enables you to import official Minecraft APKs and run them inside the launcher, without installing each version on the system. The official Minecraft app from Google Play must still be installed on the device. The launcher supports loading native mods to enhance gameplay, provides robust multi-version management with complete isolation between installations, and includes built-in tools for managing resource packs and worlds. Whether you're looking to organize different game versions, test modifications, or optimize your gaming experience, LeviLauncher offers the flexibility you need.
+devil luancher enables you to import official Minecraft APKs and run them inside the launcher, without installing each version on the system. The official Minecraft app from Google Play must still be installed on the device. The launcher supports loading native mods to enhance gameplay, provides robust multi-version management with complete isolation between installations, and includes built-in tools for managing resource packs and worlds. Whether you're looking to organize different game versions, test modifications, or optimize your gaming experience, devil luancher offers the flexibility you need.
 
 ### Key Features
 
@@ -41,7 +41,7 @@ LeviLauncher enables you to import official Minecraft APKs and run them inside t
 
 ## System Requirements
 
-Before installing LeviLauncher, ensure your device meets the following minimum specifications:
+Before installing devil luancher, ensure your device meets the following minimum specifications:
 
 - **Operating System:** Android 9.0 (API 28) or higher
 - **Device Architecture:** ARM64 (v8a)

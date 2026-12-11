@@ -113,7 +113,7 @@ public final class CurseForge {
         String project = projectId(location);
         String id = HOST + "/" + project;
         if (read == null) {
-            throw new PackageException(PackageException.Kind.NETWORK, location, "This build of LeviLauncher has no"
+            throw new PackageException(PackageException.Kind.NETWORK, location, "This build of devil luancher has no"
                     + " CurseForge API key, so it cannot read the project " + id + " of CurseForge.");
         }
         JsonElement described = data(read, API + "/mods/" + project, id);

@@ -305,75 +305,20 @@ public class GameDownloadActivity extends BaseActivity implements GameDownloads.
 
     private void syncAccount(boolean checkRemote) {
         if (disposed) return;
-        long generation = PlayClient.sessionGeneration();
-        boolean authenticated = PlayClient.isSignedIn(this);
-        boolean changed = generation != accountGeneration || signedIn != authenticated;
-        if (changed) {
-            accountGeneration = generation;
-            signedIn = authenticated;
-            catalogRequest++;
-            dataRequest++;
-            refreshing = false;
-            loadingLocal = false;
-            changingBeta = false;
-            remoteChecked = false;
-            catalogError = null;
-            latestVersionCode = 0;
-            betaAvailable = false;
-            catalog.clear();
-            betaRow.setVisibility(View.GONE);
-            betaSwitch.setEnabled(true);
-            updatingBetaSwitch = true;
-            betaSwitch.setChecked(false);
-            updatingBetaSwitch = false;
-        }
-        subtitle.setText(signedIn ? R.string.game_download_subtitle_signed_in : R.string.game_download_subtitle_signed_out);
-        int accountLabel = signedIn ? R.string.game_download_sign_out : R.string.game_download_google_sign_in;
-        accountButton.setContentDescription(getString(accountLabel));
-        TooltipCompat.setTooltipText(accountButton, getString(accountLabel));
-        accountButton.setText(signedIn ? R.string.game_download_sign_out : R.string.game_download_sign_in_short);
-        accountButton.setIconPadding(Math.round(UiKit.dp(this, signedIn ? 0 : 6)));
-        int padding = Math.round(UiKit.dp(this, 12));
-        accountButton.setPaddingRelative(padding, 0, padding, 0);
-        if (signedIn) {
-            accountButton.setIcon(null);
-            applySecondary(accountButton);
-            accountButton.setBackgroundTintList(ColorStateList.valueOf(android.graphics.Color.TRANSPARENT));
-            accountButton.setStrokeColor(ColorStateList.valueOf(UiKit.alpha(getColor(R.color.text_secondary), 100)));
-            accountButton.setStrokeWidth(Math.max(1, Math.round(UiKit.dp(this, 1))));
-        } else {
-            accountButton.setIconResource(R.drawable.ic_ui_person);
-            accountButton.setStrokeWidth(0);
-            UiKit.applyPrimary(accountButton);
-        }
+        signedIn = false;
+        accountButton.setVisibility(View.GONE);
+        betaRow.setVisibility(View.GONE);
+        subtitle.setText(R.string.import_apk_subtitle);
         applyFilters();
-        if (changed) loadLocal();
-        if (checkRemote && signedIn && !remoteChecked) refreshFromPlay();
+        if (!loadingLocal) loadLocal();
     }
 
     private void onAccountClicked() {
-        syncAccount(false);
-        if (!signedIn) {
-            googleLoginLauncher.launch(new Intent(this, GoogleLoginActivity.class));
-            return;
-        }
-        new CustomAlertDialog(this)
-                .setTitleText(getString(R.string.game_download_google_account))
-                .setMessage(getString(R.string.game_download_sign_out_message))
-                .setPositiveButton(getString(R.string.game_download_sign_out), v -> {
-                    PlayClient.signOut(this);
-                    syncAccount(false);
-                })
-                .setNegativeButton(getString(R.string.cancel), null)
-                .show();
+        // Google Play account sign-in disabled; local APK/APKS import is used instead.
     }
 
     private boolean requireSignIn() {
-        syncAccount(false);
-        if (signedIn) return true;
-        Toast.makeText(this, R.string.game_download_sign_in_required, Toast.LENGTH_SHORT).show();
-        googleLoginLauncher.launch(new Intent(this, GoogleLoginActivity.class));
-        return false;
+        return true;
     }
 
     private void reload() {
@@ -672,9 +617,9 @@ public class GameDownloadActivity extends BaseActivity implements GameDownloads.
         if (!visible.isEmpty()) return;
         emptyAction.setVisibility(View.VISIBLE);
         if (sourceMode == SOURCE_PLAY && !signedIn) {
-            emptyTitle.setText(R.string.game_download_empty_title_sign_in);
-            emptyText.setText(showError ? message : getString(R.string.game_download_empty_signed_out));
-            emptyAction.setText(R.string.game_download_google_sign_in);
+            emptyTitle.setText(R.string.import_apk);
+            emptyText.setText(R.string.import_apk_subtitle);
+            emptyAction.setText(R.string.import_apk);
         } else if (busy) {
             emptyTitle.setText(sourceMode == SOURCE_VERSIONS ? R.string.game_download_versions_loading
                     : refreshing ? R.string.game_download_checking_play : R.string.game_download_loading_local);
@@ -697,7 +642,7 @@ public class GameDownloadActivity extends BaseActivity implements GameDownloads.
     }
 
     private void onEmptyAction() {
-        if (sourceMode == SOURCE_PLAY && !signedIn) onAccountClicked();
+        if (sourceMode == SOURCE_PLAY && !signedIn) importApk();
         else if (hasFilters()) resetFilters();
         else if (sourceMode != SOURCE_DOWNLOADED) reload();
     }
@@ -917,10 +862,9 @@ public class GameDownloadActivity extends BaseActivity implements GameDownloads.
                 UiKit.applyPrimary(action);
                 action.setOnClickListener(v -> install(shown));
             } else {
-                action.setText(!signedIn ? R.string.game_download_sign_in_short
-                        : failed ? R.string.game_download_retry : R.string.game_download_download);
+                action.setText(R.string.import_apk);
                 UiKit.applyPrimary(action);
-                action.setOnClickListener(v -> startDownload(release.versionCode, versionName));
+                action.setOnClickListener(v -> importApk());
             }
             if (failed) error.setText(describe(new PlayException(task.errorKind != null ? task.errorKind : PlayException.Kind.UNKNOWN, "")));
             menu.setOnClickListener(v -> {

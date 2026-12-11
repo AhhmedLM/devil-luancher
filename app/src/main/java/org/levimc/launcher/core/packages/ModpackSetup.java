@@ -76,9 +76,9 @@ public final class ModpackSetup {
         return out.replaceAll("^_+|_+$", "");
     }
 
-    /** Whether the user is signed in to Google Play, which downloading a game needs. */
+    /** Allow modpack setup without requiring Google Play sign-in. */
     public static boolean canDownload(Context context) {
-        return org.levimc.launcher.core.play.PlayClient.isSignedIn(context);
+        return true;
     }
 
     /**

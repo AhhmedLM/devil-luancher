@@ -524,7 +524,7 @@ final class Resolver implements Closeable {
             }
             if (isServer(r.source)) {
                 // The dedicated server is virtual like the client game, but LeviLauncher runs none: never satisfied.
-                String why = GameDependency.BDS + " names the dedicated server, which is not a package and which LeviLauncher"
+                String why = GameDependency.BDS + " names the dedicated server, which is not a package and which devil luancher"
                         + " does not run: it is never downloaded, and only a server workspace of lip has it";
                 if (r.neededBy == null) throw new PackageException(PackageException.Kind.INVALID_ARGUMENT, r.source.toString(), why);
                 return fail(r, null, why);

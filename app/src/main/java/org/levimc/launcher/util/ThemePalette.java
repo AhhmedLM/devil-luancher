@@ -3,17 +3,18 @@ package org.levimc.launcher.util;
 import android.graphics.Color;
 
 /**
- * Theme colors shared with LeviLauncher for Windows (frontend/src/constants/themes.ts).
- * PRESETS is the "Preset colors" group, MORE the "More colors" group; the default is emerald.
+ * Theme colors for devil luancher.
+ * PRESETS is the "Preset colors" group, MORE the "More colors" group; the default is red.
  */
 public final class ThemePalette {
     private ThemePalette() {
     }
 
-    public static final int DEFAULT_ACCENT = 0xFF10B981;
+    public static final int DEFAULT_ACCENT = 0xFFDC2626;
 
-    /** Windows THEME_GROUPS.preset, in display order. */
+    /** Preset theme colors, in display order. */
     public static final int[] PRESETS = {
+            0xFFDC2626, // red
             0xFF10B981, // emerald
             0xFF3B82F6, // blue
             0xFF8B5CF6, // violet

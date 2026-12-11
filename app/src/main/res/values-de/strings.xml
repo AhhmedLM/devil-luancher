@@ -88,7 +88,7 @@
     <string name="mw_count_enabled">%1$d aktiviert</string>
     <string name="mw_module_config_hint">Tippe auf ein Modul, um es zu konfigurieren</string>
     <string name="mw_menu_size_hint">Titel ziehen zum Verschieben · Ecke zum Skalieren</string>
-    <string name="app_name">LeviLauncher</string>
+    <string name="app_name">devil luancher</string>
     <string name="minecraft">Minecraft</string>
     <string name="launch">Starten</string>
     <string name="beta_badge">Beta</string>
@@ -107,7 +107,7 @@
     <string name="about_title">☕ Info</string>
     <string name="copyright">©2024–2026 LeviMC. Alle Rechte vorbehalten.</string>
     <string name="font_license">Diese App verwendet die Schrift Misans.</string>
-    <string name="about_footer_github">GitHub: https://github.com/LiteLDev/LeviLauncher-Android</string>
+    <string name="about_footer_github">GitHub: https://github.com/AhhmedLM/devil-luancher</string>
     <string name="quick_actions_title">Schnellaktionen</string>
     <string name="content_mgmt_section_title">Inhaltsverwaltung</string>
     <string name="misc_section_title">Sonstiges</string>
@@ -228,8 +228,8 @@
     <string name="theme_light">Hellmodus</string>
     <string name="theme_dark">Dunkelmodus</string>
     <string name="error_no_browser">Kein Browser verfügbar</string>
-    <string name="eula_title">LeviLauncher Lizenzvereinbarung</string>
-    <string name="eula_message"><b>Willkommen bei LeviLauncher</b>\n\nDurch die Nutzung dieser Software stimmst du Folgendem zu:\n\n• Dies ist ein <b>inoffizieller</b> Minecraft-Launcher\n• Du musst eine <b>lizenzierte</b> Kopie von Minecraft besitzen\n• Jede Form von Piraterie oder Cheating ist verboten\n• Mods/Ressourcenpakete verwendest du auf eigenes Risiko\n• Keine Verbindung zu Mojang/Microsoft\n\nDie weitere Nutzung gilt als Zustimmung</string>
+    <string name="eula_title">devil luancher Lizenzvereinbarung</string>
+    <string name="eula_message"><b>Willkommen bei devil luancher</b>\n\nDurch die Nutzung dieser Software stimmst du Folgendem zu:\n\n• Dies ist ein <b>inoffizieller</b> Minecraft-Launcher\n• Du musst eine <b>lizenzierte</b> Kopie von Minecraft besitzen\n• Jede Form von Piraterie oder Cheating ist verboten\n• Mods/Ressourcenpakete verwendest du auf eigenes Risiko\n• Keine Verbindung zu Mojang/Microsoft\n\nDie weitere Nutzung gilt als Zustimmung</string>
     <string name="eula_agree">Akzeptieren</string>
     <string name="eula_exit">Ablehnen</string>
     <string name="allow_unknown_sources">Bitte erlaube die Installation aus unbekannten Quellen, bevor du fortfährst</string>
@@ -286,7 +286,7 @@
     <string name="instance_delete_confirm_title">Instanz löschen</string>
     <string name="instance_delete_confirm_msg">Möchtest du diese Instanz wirklich löschen? Alle Daten einschließlich der Welten werden dauerhaft entfernt.</string>
     <string name="instance_backup_title">Instanz sichern</string>
-    <string name="instance_backup_desc">Erstelle eine vollständige Sicherung dieser Instanz in Download/LeviLauncher/Backups.</string>
+    <string name="instance_backup_desc">Erstelle eine vollständige Sicherung dieser Instanz in Download/devil luancher/Backups.</string>
     <string name="instance_backup_button">Instanz sichern</string>
     <string name="instance_backup_confirm_message">Jetzt eine vollständige Sicherung dieser Instanz erstellen? Beende Minecraft zuvor, falls es läuft, damit sich Dateien während der Sicherung nicht ändern.</string>
     <string name="instance_backup_in_progress">Instanz wird gesichert…</string>
@@ -527,9 +527,9 @@
     <string name="ms_device_code_login_desc">Öffne eine private Browsersitzung, in der der Gerätecode bereits eingetragen ist.</string>
     <string name="ms_webview_login">Eingebettete Anmeldung öffnen</string>
     <string name="ms_webview_option_title">Eingebettete WebView</string>
-    <string name="ms_webview_login_desc">Melde dich an, ohne LeviLauncher zu verlassen. Nutze dies, wenn der Browser-Ablauf nicht verfügbar ist.</string>
+    <string name="ms_webview_login_desc">Melde dich an, ohne devil luancher zu verlassen. Nutze dies, wenn der Browser-Ablauf nicht verfügbar ist.</string>
     <string name="ms_device_code_title">Mit Gerätecode anmelden</string>
-    <string name="ms_device_code_instructions">Öffne die Geräteanmeldeseite von Microsoft, gib diesen Code ein und bestätige dann den Zugriff. LeviLauncher schließt den Vorgang automatisch ab.</string>
+    <string name="ms_device_code_instructions">Öffne die Geräteanmeldeseite von Microsoft, gib diesen Code ein und bestätige dann den Zugriff. devil luancher schließt den Vorgang automatisch ab.</string>
     <string name="ms_device_code_label">Microsoft-Gerätecode</string>
     <string name="ms_device_code_requesting">Sicherer Code wird angefordert…</string>
     <string name="ms_device_code_waiting_code">--------</string>
@@ -543,7 +543,7 @@
     <string name="ms_device_code_copied">Code kopiert</string>
     <string name="ms_device_code_open_browser">Microsoft-Anmeldung öffnen</string>
     <string name="ms_device_code_step_title">Schließe die Anmeldung in deinem Browser ab</string>
-    <string name="ms_device_code_browser_note">LeviLauncher öffnet deinen Standardbrowser in einer privaten Sitzung, trägt den Code automatisch ein und fordert eine neue Microsoft-Anmeldung an.</string>
+    <string name="ms_device_code_browser_note">devil luancher öffnet deinen Standardbrowser in einer privaten Sitzung, trägt den Code automatisch ein und fordert eine neue Microsoft-Anmeldung an.</string>
     <string name="ms_choose_other_method">Andere Methode</string>
     <string name="ms_no_browser">Auf diesem Gerät ist kein Browser verfügbar.</string>
     <string name="ms_default_browser_no_private_mode">Dein Standardbrowser unterstützt keine private Anmeldung. Aktualisiere ihn oder nutze die WebView-Anmeldung.</string>
@@ -555,13 +555,13 @@
     <string name="ms_active_badge">Aktiv</string>
     <string name="ms_account_subtitle_format">Benutzer-ID: %1$s • Aktualisiert: %2$s</string>
     <string name="xbox_avatar">Xbox-Avatar</string>
-    <string name="launcher_managed_mc_login">Mit LeviLauncher bei Minecraft anmelden</string>
+    <string name="launcher_managed_mc_login">Mit devil luancher bei Minecraft anmelden</string>
     <string name="dialog_title_login_required">Anmeldung erforderlich</string>
     <string name="dialog_message_login_required">Die Launcher-verwaltete Anmeldung ist aktiviert, aber es ist kein Konto angemeldet. Gehe zu Konten, um dich anzumelden.</string>
     <string name="go_to_accounts">Konten</string>
     <string name="disable_launcher_login_and_continue">Schließen</string>
     <string name="ms_feature_disabled_title">Funktion deaktiviert</string>
-    <string name="ms_feature_disabled_desc">Bitte aktiviere \'Mit LeviLauncher bei Minecraft anmelden\' in den Einstellungen, um Microsoft-Konten zu verwalten.</string>
+    <string name="ms_feature_disabled_desc">Bitte aktiviere \'Mit devil luancher bei Minecraft anmelden\' in den Einstellungen, um Microsoft-Konten zu verwalten.</string>
     <string name="ms_activated">Aktiviert</string>
     <string name="label_current_account">Aktuelles Konto</string>
     <string name="label_other_accounts">Weitere Konten</string>
@@ -821,19 +821,19 @@
     <string name="tag_custom">Benutzerdefiniert</string>
     <string name="vanilla_prefix">Vanilla %s</string>
     <string name="about_page_title">Über</string>
-    <string name="about_subtitle">LeviLauncher — Ein moderner Minecraft-Bedrock-Launcher</string>
+    <string name="about_subtitle">devil luancher — Ein moderner Minecraft-Bedrock-Launcher</string>
     <string name="about_authors_title">👥 Autoren &amp; Maintainer</string>
     <string name="about_author_name">DreamGuXiang</string>
     <string name="about_author_badge">Autor</string>
-    <string name="about_author_role">LeviLauncher Autoren</string>
+    <string name="about_author_role">devil luancher Autoren</string>
     <string name="about_afdian">Afdian</string>
     <string name="about_patreon">Patreon</string>
     <string name="about_source_title">Quellcode &amp; Open Source</string>
-    <string name="about_github_repo">GitHub · LeviLauncher</string>
+    <string name="about_github_repo">GitHub · devil luancher</string>
     <string name="about_github_org">LiteLDev</string>
     <string name="about_license_note">Details zur Lizenz findest du in der Datei LICENSE im Repository.</string>
     <string name="about_contribute_title">Beitragen</string>
-    <string name="about_contribute_desc">Beiträge über Issues oder Pull Requests sind willkommen, um LeviLauncher zu verbessern.</string>
+    <string name="about_contribute_desc">Beiträge über Issues oder Pull Requests sind willkommen, um devil luancher zu verbessern.</string>
     <string name="about_issues">Issue</string>
     <string name="about_star_fork">Star / Fork</string>
     <string name="theme_color_title">Designfarbe</string>
@@ -966,10 +966,10 @@
     <string name="mod_config_hotbar_slot_size">Größe von Schnellleistenslot %1$d (dp)</string>
     <string name="mod_config_hotbar_slot_opacity">Deckkraft von Schnellleistenslot %1$d</string>
     <string name="changelog_title">Neuigkeiten</string>
-    <string name="changelog_version">LeviLauncher %1$s</string>
+    <string name="changelog_version">devil luancher %1$s</string>
     <string name="changelog_continue">Fortsetzen</string>
     <string name="news_title">Launcher-News</string>
-    <string name="news_subtitle">Updates, Ankündigungen und wichtige Hinweise vom LeviLauncher-Team.</string>
+    <string name="news_subtitle">Updates, Ankündigungen und wichtige Hinweise vom devil luancher-Team.</string>
     <string name="news_enable_notifications">Benachrichtigungen aktivieren</string>
     <string name="news_refresh">News aktualisieren</string>
     <string name="news_empty">Es wurden noch keine News veröffentlicht.</string>
@@ -979,7 +979,7 @@
     <string name="news_refresh_failed">Aktualisierung fehlgeschlagen. Gespeicherte News werden angezeigt.</string>
     <string name="news_unread_description">Launcher-News, %1$d ungelesen</string>
     <string name="news_notification_channel">Launcher-News</string>
-    <string name="news_notification_channel_description">Neue Ankündigungen und wichtige Hinweise zu LeviLauncher</string>
+    <string name="news_notification_channel_description">Neue Ankündigungen und wichtige Hinweise zu devil luancher</string>
     <string name="mod_config_category_slots">Slots</string>
     <string name="mod_config_category_appearance">Darstellung</string>
     <string name="mod_config_category_behavior">Verhalten</string>
@@ -1025,7 +1025,7 @@
     <string name="bg_media_import_failed">Dieser Hintergrund konnte nicht geladen werden. Wähle ein unterstütztes Foto oder GIF.</string>
     <string name="bg_media_blur_unavailable">Android 12+</string>
     <string name="screenshot_saved">Screenshot gespeichert</string>
-    <string name="backup_select_downloads">Wähle den Ordner „Downloads“, um Backups unter Downloads/LeviLauncher/Backups zu speichern.</string>
+    <string name="backup_select_downloads">Wähle den Ordner „Downloads“, um Backups unter Downloads/devil luancher/Backups zu speichern.</string>
     <string name="beta_updates">Beta-Updates erhalten</string>
     <string name="beta_updates_desc">Aktivieren, um Vorabversionen von Updates zu erhalten</string>
     <plurals name="flat_layers_count">
@@ -1042,7 +1042,7 @@
     </plurals>
     <string-array name="launcher_tips">
         <item>In den Einstellungen kannst du Design, Farbe, Hintergrund und weitere Darstellungsoptionen an dein Setup anpassen.</item>
-        <item>LeviLauncher ist Open Source. Melde Launcher-Probleme oder schlage Verbesserungen über GitHub-Issues vor.</item>
+        <item>devil luancher ist Open Source. Melde Launcher-Probleme oder schlage Verbesserungen über GitHub-Issues vor.</item>
         <item>Mit dem Versions-Dropdown wechselst du schnell die aktuelle Instanz.</item>
         <item>Lesen die Leute das hier eigentlich?</item>
         <item>Du kannst Mods per Drag-and-drop verschieben, um ihre Ladepriorität zu ändern.</item>
@@ -1060,7 +1060,7 @@
     </string-array>
     <string name="accounts_page_title">Microsoft-Konten</string>
     <string name="accounts_count">%1$d gespeichert</string>
-    <string name="accounts_auto_sign_in">Mit LeviLauncher in Minecraft anmelden</string>
+    <string name="accounts_auto_sign_in">Mit devil luancher in Minecraft anmelden</string>
     <string name="accounts_auto_sign_in_on">Das aktive Konto in Minecraft verwenden. Offline-Spielen bleibt möglich.</string>
     <string name="accounts_auto_sign_in_off">Konten bleiben gespeichert. Aktiviere dies, um das aktive Konto in Minecraft zu verwenden.</string>
     <string name="accounts_empty_title">Füge dein erstes Konto hinzu</string>
@@ -1072,7 +1072,7 @@
     <string name="accounts_refresh_sign_in">Anmeldung erneuern</string>
     <string name="accounts_sign_in_again">Erneut anmelden</string>
     <string name="accounts_remove">Konto entfernen</string>
-    <string name="accounts_remove_message">%1$s aus LeviLauncher entfernen? Dein Microsoft-Konto wird dadurch nicht gelöscht.</string>
+    <string name="accounts_remove_message">%1$s aus devil luancher entfernen? Dein Microsoft-Konto wird dadurch nicht gelöscht.</string>
     <string name="accounts_switching">Konto wird gewechselt…</string>
     <string name="accounts_removing">Konto wird entfernt…</string>
     <string name="accounts_details_message">Xbox-ID: %1$s\nZuletzt aktualisiert: %2$s</string>
@@ -1081,12 +1081,12 @@
     <string name="accounts_launch_signed_out_offline">Offline: Minecraft wird ohne Online-Anmeldung gestartet. Deine gespeicherten Konten bleiben unverändert.</string>
     <string name="accounts_sign_in_subtitle">Wähle, wie du dein Microsoft-/Xbox-Profil hinzufügen möchtest.</string>
     <string name="accounts_embedded_title">Hier anmelden</string>
-    <string name="accounts_embedded_description">Die Anmeldeseite von Microsoft direkt in LeviLauncher verwenden.</string>
+    <string name="accounts_embedded_description">Die Anmeldeseite von Microsoft direkt in devil luancher verwenden.</string>
     <string name="accounts_device_title">Mit einem Code anmelden</string>
     <string name="accounts_device_description">Nutze deinen Browser oder gib den Code auf einem anderen Gerät ein.</string>
     <string name="accounts_device_steps">Öffne die Microsoft-Seite und bestätige den Code. Du kannst die Adresse auch auf einem anderen Gerät verwenden.</string>
     <string name="accounts_microsoft_page">Sichere Anmeldeseite von Microsoft</string>
-    <string name="news_feed_subtitle">Neuigkeiten zu LeviLauncher</string>
+    <string name="news_feed_subtitle">Neuigkeiten zu devil luancher</string>
     <string name="news_all">Alle News</string>
     <string name="news_count">%1$d insgesamt</string>
     <string name="news_no_important">Derzeit keine wichtigen Hinweise.</string>
@@ -1117,7 +1117,7 @@
     <string name="creator_notice_headline">Halte Downloads aus deinen YouTube-Videos heraus.</string>
     <string name="creator_notice_risk">Das Zeigen dieser Seite oder das Besprechen des Versionswechsels von Minecraft Bedrock unter Android kann mit nicht autorisierten Downloads verwechselt werden, selbst wenn Minecraft legal über die Google-Play-API heruntergeladen wurde. Das kann zur Entfernung des Videos oder zu einer Verwarnung wegen Verstoßes gegen die Community-Richtlinien führen, auch ohne dass ein Download gezeigt wird.</string>
     <string name="creator_notice_ownership">Wenn dein Google-Konto Minecraft nicht besitzt, kannst du es nicht über den Launcher herunterladen und installieren.</string>
-    <string name="creator_notice_source_text">LeviLauncher verwendet ein Konto, das Minecraft besitzt, um direkt von Google Play herunterzuladen. Der folgende Quellcode zeigt, wie LeviLauncher über die Google-Play-API herunterlädt.</string>
+    <string name="creator_notice_source_text">devil luancher verwendet ein Konto, das Minecraft besitzt, um direkt von Google Play herunterzuladen. Der folgende Quellcode zeigt, wie devil luancher über die Google-Play-API herunterlädt.</string>
     <string name="creator_notice_source_link">Play-API-Quellcode ansehen</string>
     <string name="creator_notice_remember">Nicht mehr anzeigen</string>
     <string name="creator_notice_acknowledge">Okay, verstanden</string>
@@ -1784,24 +1784,24 @@
     <string name="instances_ui_info_name">Name: %1$s</string>
     <string name="instances_ui_icon_hint">Das Symbol wird auch für die Verknüpfung auf dem Startbildschirm verwendet. Tippe auf das Symbol, um es zu ändern.</string>
     <string name="instances_ui_icon_import_failed">Dieses Bild konnte nicht importiert werden.</string>
-    <string name="misc_about_subtitle">LeviLauncher - Ein moderner Minecraft Bedrock Launcher</string>
+    <string name="misc_about_subtitle">devil luancher - Ein moderner Minecraft Bedrock Launcher</string>
     <string name="misc_about_authors">Autoren &amp; Betreuer</string>
-    <string name="misc_about_maintainer_role">LeviLauncher-Maintainer</string>
+    <string name="misc_about_maintainer_role">devil luancher-Maintainer</string>
     <string name="misc_about_thanks">Besonderer Dank</string>
-    <string name="misc_about_thanks_desc">Besonderer Dank an Personen und Projekte, die LeviLauncher unterstützen.</string>
+    <string name="misc_about_thanks_desc">Besonderer Dank an Personen und Projekte, die devil luancher unterstützen.</string>
     <string name="misc_about_rhymc">RhyMC</string>
     <string name="misc_about_website">Website</string>
     <string name="misc_about_sponsors">Unterstützer (Sponsoren)</string>
     <string name="misc_about_sponsors_desc">Danke an alle Sponsoren und Unterstützer für die Entwicklung des Projekts!</string>
     <string name="misc_about_github_org">LiteLDev Organisation</string>
-    <string name="misc_about_license_tip">LeviLauncher für Android steht unter der Apache-2.0-Lizenz. Den vollständigen Text findest du unter LICENSE im Repository.</string>
-    <string name="misc_about_contribute_desc">Beiträge über Issues oder Pull Requests sind willkommen, um LeviLauncher zu verbessern.</string>
+    <string name="misc_about_license_tip">devil luancher für Android steht unter der Apache-2.0-Lizenz. Den vollständigen Text findest du unter LICENSE im Repository.</string>
+    <string name="misc_about_contribute_desc">Beiträge über Issues oder Pull Requests sind willkommen, um devil luancher zu verbessern.</string>
     <string name="misc_accounts_title">Microsoft-Konto</string>
     <string name="misc_accounts_subtitle">Verwalte die Konten, mit denen du dich bei Minecraft anmeldest</string>
     <string name="misc_accounts_list">Konten</string>
     <string name="misc_accounts_current">Aktuelles Konto</string>
     <string name="misc_accounts_disabled_title">Kontoverwaltung ist aus</string>
-    <string name="misc_accounts_disabled_desc">Aktiviere in den Einstellungen \"Mit LeviLauncher bei Minecraft anmelden\", um Microsoft-Konten zu verwalten.</string>
+    <string name="misc_accounts_disabled_desc">Aktiviere in den Einstellungen \"Mit devil luancher bei Minecraft anmelden\", um Microsoft-Konten zu verwalten.</string>
     <string name="misc_accounts_go_settings">Zu den Einstellungen</string>
     <string name="mods_get_mods">Mods holen</string>
     <string name="mods_subtitle">%1$s · Mods: %2$d · Aktiviert: %3$d</string>

@@ -45,7 +45,7 @@ public final class LeviBackupFormat {
     public static final String LEGACY_FORMAT = "levilauncher_instance_backup";
     public static final String MANIFEST = "manifest.json";
     public static final String PACKAGES = "packages.json";
-    public static final String APP = "LeviLauncher-Android";
+    public static final String APP = "devil luancher-Android";
 
     public static final String WORLDS = "worlds", PACKS = "packs", CONFIG = "config", SECTION_PACKAGES = "packages",
             PLATFORM = "platform";
